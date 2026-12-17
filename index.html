@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Протокол «Поврежденные скрины подарков»</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>Протокол «Поврежденные скрины подарков»</h1>
+  <div class="sub">два дела · пять частей · один финал</div>
+</header>
+
+<div class="cases">
+  <button class="case-btn active" data-case="vika">Дело №1 — Викен подарок</button>
+  <button class="case-btn" data-case="dima">Дело №2 — пять листов Диме</button>
+</div>
+
+<main>
+
+  <!-- ================= ВИКА ================= -->
+  <section class="case-pane active" id="case-vika" data-theme="cyan">
+
+    <div class="story">
+      <span class="label">Сюжет дела №1</span>
+      <div class="dialog">
+        <div class="line"><span class="speaker agni">Агни:</span><span class="text">Хей привет!! Что же давай к делу, я тут сделал подарок НО КОЕ-КТО СЛОМАЛ КОД!! Даже не Незнакомец представляешь?!</span></div>
+        <div class="line"><span class="speaker sanni">Звездочка:</span><span class="text">Всмысле?! Он жив??</span></div>
+        <div class="line"><span class="speaker agni">Агни:</span><span class="text">Да Санни, Полухеробрин не умер... Так вот!! Давай восстановим все и поправим, я подготовил сайт для решения нашей проблемы. И таааак... Первое это часть от подарка Вики. Думаю здесь есть возможность восстановить код, надеюсь я не перепутаю и скину туда куда надо!!</span></div>
+        <div class="line"><span class="speaker sanni">Звездочка:</span><span class="text">Агни я попробую расшифровать это, но думаю займет некоторое время!!</span></div>
+        <div class="line"><span class="speaker agni">Агни:</span><span class="text">Хорошо!! Смотри чужую помощь не используй!!!</span></div>
+        <div class="line"><span class="speaker sanni">Звездочка:</span><span class="text">ну конечно как ты обо мне мог такое подумать хе-хе)</span></div>
+        <div class="line"><span class="speaker agni">Агни:</span><span class="text">ладно я спешу к Незнакомцу!!</span></div>
+        <div class="line"><span class="speaker sanni">Звездочка:</span><span class="text">Удачи!!!</span></div>
+      </div>
+    </div>
+
+    <div class="part-tabs">
+      <button class="part-tab active" data-part="1">Часть 1</button>
+      <button class="part-tab locked" data-part="2">Часть 2 <span class="lock-date"></span></button>
+      <button class="part-tab locked" data-part="3">Часть 3 <span class="lock-date"></span></button>
+      <button class="part-tab locked" data-part="4">Часть 4 <span class="lock-date"></span></button>
+      <button class="part-tab locked" data-part="5">Часть 5 <span class="lock-date"></span></button>
+    </div>
+
+    <!-- Часть 1 -->
+    <div class="part-pane active" data-part="1" data-code="супертой"
+         data-ok="Звездочка: О! Ты справилась! Держи следующую часть."
+         data-bad="Звездочка: Не-а, не то. Попробуй ещё раз!">
+      <div class="part-head">
+        <div class="part-title">Часть 1 — <span class="part-name">От кого?</span></div>
+        <div class="status">закрыто</div>
+      </div>
+      <div class="part-body">
+        <div class="line"><span class="speaker sanni">Звездочка:</span><span class="text">эй ты! Слушай Вика) Новый год все равно близко, давай ты сама расшифруешь эту дичь! Либо вообще все на Диму кинь! Он в информатике шарит. Справку у Миши проси!!</span></div>
+        <div class="hint">Подсказка: тебе скинули шифр из цифр со справкой</div>
+        <div class="code-row">
+          <input type="text" placeholder="Введи код">
+          <button>Проверить</button>
+        </div>
+        <div class="msg"></div>
+      </div>
+    </div>
+
+    <!-- Часть 2 -->
+    <div class="part-pane" data-part="2" data-code="плюш"
+         data-ok="Звездочка: Сюда! Моя школа) Кстати Агни мило так спит. Только ему не говори что я подглядела как он спит!! Он просто в одних шортах был... и у него крылья такие клевые были!! грех же не посмотреть!"
+         data-bad="Звездочка: М-да, не то... Я в тебя верю!!!">
+      <div class="part-head">
+        <div class="part-title">Часть 2 — <span class="part-name">Вид</span></div>
+        <div class="status">закрыто</div>
+      </div>
+      <div class="part-body">
+        <div class="line"><span class="speaker agni">Агни:</span><span class="text">Звездочка я нашел для тебя второе решение</span></div>
+        <div class="line"><span class="speaker sanni">Звездочка:</span><span class="text">Ну и что же ты откопал на этот раз Агни :3 Ты так хорошо этим владеешь прям насмотреться не могу</span></div>
+        <div class="line"><span class="speaker agni">Агни:</span><span class="text">Оу... Спасибо. *покраснел* Так ладно!! Шифр цезаря!! Код уже скинул удачи!!</span></div>
+        <div class="line"><span class="speaker sanni">Звездочка:</span><span class="text">Ну и милаш!! Так ладно про него позже посплетничаем, бегом разгадывать, скорее всего Миша тебе скинул слово!</span></div>
+        <div class="hint">Подсказка: все у Миши</div>
+        <div class="code-row">
+          <input type="text" placeholder="Введи код">
+          <button>Проверить</button>
+        </div>
+        <div class="msg"></div>
+      </div>
+    </div>
+
+    <!-- Часть 3 -->
+    <div class="part-pane" data-part="3" data-code="бака"
+         data-ok="Звездочка: Ураа! Ну все, слушай Викусь) Агнитевс довольно прикольный, честно его скромность, забота и неизвестность прикольна. Но что он убил всю вселенную меня совсем не волнует, слишком часто накручивает когда на деле мне нравится что он делает."
+         data-bad="Звездочка: Нее, совсем не подходит.">
+      <div class="part-head">
+        <div class="part-title">Часть 3 — <span class="part-name">Часть!?</span></div>
+        <div class="status">закрыто</div>
+      </div>
+      <div class="part-body">
+        <div class="line"><span class="speaker agni">Агни:</span><span class="text">Хорошо справляешься! Слушай не хотела пойти на расшифраторщика??</span></div>
+        <div class="line"><span class="speaker sanni">Звездочка:</span><span class="text">Нет пожалуй откажусь... эти шифры уже по шею</span></div>
+        <div class="line"><span class="speaker agni">Агни:</span><span class="text">Ладно соглашусь, поэтому я нашел следующий момент. Только... Это довольно необычный подход скрытия данных.</span></div>
+        <div class="line"><span class="speaker sanni">Звездочка:</span><span class="text">Ну-ка?</span></div>
+        <div class="line"><span class="speaker agni">Агни:</span><span class="text">Здесь слово спрятано в фото</span></div>
+        <div class="line"><span class="speaker sanni">Звездочка:</span><span class="text">ДАЙ!!</span></div>
+        <div class="line"><span class="speaker agni">Агни:</span><span class="text">На держи все, я побежал давай удачи!</span></div>
+        <div class="line"><span class="speaker sanni">Звездочка:</span><span class="text">Спасибки!!! Он ушел? И так Викусь) Что может тебе про Агни еще спалить что-нибудь?? Ладно позже сейчас фотка.</span></div>
+        <div class="hint">Подсказка: у Миши есть следующие действия</div>
+        <div class="code-row">
+          <input type="text" placeholder="Введи код">
+          <button>Проверить</button>
+        </div>
+        <div class="msg"></div>
+      </div>
+    </div>
+
+    <!-- Часть 4 -->
+    <div class="part-pane" data-part="4" data-code="мга"
+         data-ok="Звездочка: Кстати, Агни так мило краснеет, не смотря на то что у него отключены эмоции. Он не умеет скрывать свои чувства любви как бы ни пытался. Особенно при предсмертном положении. Но когда он вернулся я ему знатно сковородой пробила. Но если говорить, он единственный кто пока за это время думал обо мне."
+         data-bad="Звездочка: Хм, не сходится. Давай ещё.">
+      <div class="part-head">
+        <div class="part-title">Часть 4 — <span class="part-name">откуда</span></div>
+        <div class="status">закрыто</div>
+      </div>
+      <div class="part-body">
+        <div class="line"><span class="speaker agni">Агни:</span><span class="text">Ух ты! Ты уже и это сделала??</span></div>
+        <div class="line"><span class="speaker sanni">Звездочка:</span><span class="text">Да, это я! А что там сложного? там все видно было!</span></div>
+        <div class="line"><span class="speaker agni">Агни:</span><span class="text">Ладно, следующее это список? Нахрена полухиробрину список?? Ладно разбирайся я побежал</span></div>
+        <div class="line"><span class="speaker sanni">Звездочка:</span><span class="text">Ага, давай! Ладно Вик, позже посплетничаем >:3</span></div>
+        <div class="hint">Подсказка: список отдаем</div>
+        <div class="code-row">
+          <input type="text" placeholder="Введи код">
+          <button>Проверить</button>
+        </div>
+        <div class="msg"></div>
+      </div>
+    </div>
+
+    <!-- Часть 5 -->
+    <div class="part-pane" data-part="5" data-code="delete hackpoluherobrin accept 2000/24/10"
+         data-ok="Звездочка: Туда этот!! Погнали рассказывать!!"
+         data-bad="Звездочка: Блин не то!">
+      <div class="part-head">
+        <div class="part-title">Часть 5 — <span class="part-name">Уффф</span></div>
+        <div class="status">закрыто</div>
+      </div>
+      <div class="part-body">
+        <div class="line"><span class="speaker agni">Агни:</span><span class="text">Ладно, в принципе осталось только разобрать слова что я нашел с ответов</span></div>
+        <div class="line"><span class="speaker sanni">Звездочка:</span><span class="text">Хорошо, слушай Агни! Сегодня 31 декабря и может сходим куда-нибудь?? В кафе или зоопарк?</span></div>
+        <div class="line"><span class="speaker agni">Агни:</span><span class="text">м? Без проблем Санни! Я посмотрю куда можно сходить) Ладно я пойду. Слова также скинул</span></div>
+        <div class="line"><span class="speaker sanni">Звездочка:</span><span class="text">Удачки!!</span></div>
+        <div class="hint">Подсказка: Слова скинул Миша</div>
+        <div class="code-row">
+          <input type="text" placeholder="Введи код">
+          <button>Проверить</button>
+        </div>
+        <div class="msg"></div>
+      </div>
+    </div>
+
+    <div class="final" id="final-vika">
+      <h3>Дело №1 закрыто</h3>
+      <div class="dialog">
+        <div class="line"><span class="speaker sanni">Звездочка:</span><span class="text">Агни!! Мы! То-есть я все сделала!! Посмотри какой милый вааа!!</span></div>
+        <div class="line"><span class="speaker agni">Агни:</span><span class="text">Звездочка в смысле мы!?</span></div>
+        <div class="line"><span class="speaker sanni">Звездочка:</span><span class="text">ой, да все равно уже 31-ое</span></div>
+        <div class="line"><span class="speaker agni">Агни:</span><span class="text">Ладно, так уж и быть, но в следующий раз так не делай!</span></div>
+        <div class="line"><span class="speaker sanni">Звездочка:</span><span class="text">не буду честно!</span></div>
+      </div>
+    </div>
+  </section>
+
+   <!-- ================= ДИМА ================= -->
+  <section class="case-pane" id="case-dima" data-theme="purple">
+
+    <div class="story">
+      <span class="label">Сюжет дела №2</span>
+      <div class="dialog">
+        <div class="line"><span class="speaker agni">Агнитевс:</span><span class="text">Незнакомец, у нас проблема. Этот олух блять жив и повредил файлы подарков!!</span></div>
+        <div class="line"><span class="speaker stranger">Незнакомец:</span><span class="text">Ха. Значит, Дима теперь наш должник.))</span></div>
+        <div class="line"><span class="speaker agni">Агнитевс:</span><span class="text">Не так быстро. Я подготовил сайт. Пять частей.</span></div>
+        <div class="line"><span class="speaker stranger">Незнакомец:</span><span class="text">Ладно. Но только один раз. Может, два. Не больше.</span></div>
+        <div class="line"><span class="speaker agni">Агнитевс:</span><span class="text">Договорились</span></div>
+        <div class="line"><span class="speaker stranger">Незнакомец:</span><span class="text">Обижаешь. Я не такой добрый пупсик.))</span></div>
+      </div>
+    </div>
+
+    <div class="part-tabs">
+      <button class="part-tab active" data-part="1">Часть 1</button>
+      <button class="part-tab locked" data-part="2">Часть 2 <span class="lock-date"></span></button>
+      <button class="part-tab locked" data-part="3">Часть 3 <span class="lock-date"></span></button>
+      <button class="part-tab locked" data-part="4">Часть 4 <span class="lock-date"></span></button>
+      <button class="part-tab locked" data-part="5">Часть 5 <span class="lock-date"></span></button>
+    </div>
+
+    <!-- Часть 1 -->
+    <div class="part-pane active" data-part="1" data-code="общий и свой"
+         data-ok="Незнакомец: Ага, еще выпендривался что что-то умеет) Все за тебя, олуха делаю!"
+         data-bad="Незнакомец: лох).">
+      <div class="part-head">
+        <div class="part-title">Часть 1 — <span class="part-name">Тип</span></div>
+        <div class="status">закрыто</div>
+      </div>
+      <div class="part-body">
+        <div class="line"><span class="speaker stranger">Незнакомец:</span><span class="text">Эй умник!! Гони уже файл</span></div>
+        <div class="line"><span class="speaker agni">Агнитевс:</span><span class="text">угу держи. я побежал с другим подарком разбираться</span></div>
+        <div class="line"><span class="speaker stranger">Незнакомец:</span><span class="text">Нет иди нахуй)) Ладно, Слышь? Димон за меня все сделай, мне просто лень и я вообще не хочу страдать твоим подарком. Заодно самостоятельно соберешь все данные о своем подарке или подарках. Крч иди нахуй мне на тебя поебать!</span></div>
+        <div class="hint">Подсказка: как обычно шифр у Мигеля ищи))</div>
+        <div class="code-row">
+          <input type="text" placeholder="Введи код">
+          <button>Проверить</button>
+        </div>
+        <div class="msg"></div>
+      </div>
+    </div>
+
+    <!-- Часть 2 -->
+    <div class="part-pane" data-part="2" data-code="брелок"
+         data-ok="Незнакомец: Ну надо же. Ты опять справился за счет моей помощи))"
+         data-bad="Незнакомец: Оп!! соси!!">
+      <div class="part-head">
+        <div class="part-title">Часть 2 — <span class="part-name">Вид</span></div>
+        <div class="status">закрыто</div>
+      </div>
+      <div class="part-body">
+        <div class="line"><span class="speaker stranger">Незнакомец:</span><span class="text">Эй! ну где там вторая часть?</span></div>
+        <div class="line"><span class="speaker agni">Агнитевс:</span><span class="text">Слушай не наглей! Вот держи, тоже шифр разберешься. Я побежал</span></div>
+        <div class="line"><span class="speaker stranger">Незнакомец:</span><span class="text">Ага давай! Ну продолжу тебя эксплотировать Димочка)) Крч разберешься</span></div>
+        <div class="hint">Подсказка: К Мигелю за данными лезь! (мне лень и кст буквы слитно пиши)</div>
+        <div class="code-row">
+          <input type="text" placeholder="Введи код">
+          <button>Проверить</button>
+        </div>
+        <div class="msg"></div>
+      </div>
+    </div>
+
+    <!-- Часть 3 -->
+    <div class="part-pane" data-part="3" data-code="Моя Сила В Том, Чтобы Никогда Не Сдаваться!"
+         data-ok="Незнакомец: Ебать какая фразочка философ ебанный))"
+         data-bad="Незнакомец: Ага, понятно все с тобой олух.)">
+      <div class="part-head">
+        <div class="part-title">Часть 3 — <span class="part-name">Часть!?</span></div>
+        <div class="status">закрыто</div>
+      </div>
+      <div class="part-body">
+        <div class="line"><span class="speaker agni">Агнитевс:</span><span class="text">И так для тебя на этот раз перевести? Ну ок на "My Strength Is Never Giving Up!"</span></div>
+        <div class="line"><span class="speaker stranger">Незнакомец:</span><span class="text">Ебать, ну нашел прям тяжелую задачку)))</span></div>
+        <div class="line"><span class="speaker agni">Агнитевс:</span><span class="text">Иди нахуй! я побежал.</span></div>
+        <div class="hint">Подсказка: Агнитевс уже написал фразу еблан, подсказка не нужна!</div>
+        <div class="code-row">
+          <input type="text" placeholder="Введи код">
+          <button>Проверить</button>
+        </div>
+        <div class="msg"></div>
+      </div>
+    </div>
+
+    <!-- Часть 4 -->
+    <div class="part-pane" data-part="4" data-code="чк"
+         data-ok="Незнакомец: Ебать какой я молодец!! Крч про Агнитевса кстати, я хоть и поливаю его говном, но он однажды сказал такую фразу... <Не говори что это конец!! Давай просто забьем про обнуление, начнем все с чистого листа... Будем жить как прежде...> Этого было достаточно чтобы забыть про свои травмы и боли. Он лучший друг которого можно пожелать)"
+         data-bad="Незнакомец: Лоханулся)">
+      <div class="part-head">
+        <div class="part-title">Часть 4 — <span class="part-name">откуда</span></div>
+        <div class="status">закрыто</div>
+      </div>
+      <div class="part-body">
+        <div class="line"><span class="speaker agni">Агнитевс:</span><span class="text">Что же хорошо справляешься для такого ленивого как ты...</span></div>
+        <div class="line"><span class="speaker stranger">Незнакомец:</span><span class="text">Да чтобы Я!!! И ленился??? Да это не про меня</span></div>
+        <div class="line"><span class="speaker agni">Агнитевс:</span><span class="text">Если я тебе напомню что ты все время в бою не помогал это тебе что-то даст?</span></div>
+        <div class="line"><span class="speaker stranger">Незнакомец:</span><span class="text">Ой Все молчи и гони задание</span></div>
+        <div class="line"><span class="speaker agni">Агнитевс:</span><span class="text">Ладно на список и пробуй с ним разобраться. Я пошел</span></div>
+        <div class="line"><span class="speaker stranger">Незнакомец:</span><span class="text">Ага вали) Ладно давай делай как обычно.</span></div>
+        <div class="hint">Подсказка: аудио или метаданные файла.</div>
+        <div class="code-row">
+          <input type="text" placeholder="Введи код">
+          <button>Проверить</button>
+        </div>
+        <div class="msg"></div>
+      </div>
+    </div>
+
+    <!-- Часть 5 -->
+    <div class="part-pane" data-part="5" data-code="delete hackpoluherobrin accept 2000/24/10"
+         data-ok="Незнакомец: Красава) Ну все свободен!"
+         data-bad="Незнакомец: Нихуя не получилось">
+      <div class="part-head">
+        <div class="part-title">Часть 5 — <span class="part-name">конец</span></div>
+        <div class="status">закрыто</div>
+      </div>
+      <div class="part-body">
+        <div class="line"><span class="speaker agni">Агнитевс:</span><span class="text">Все последняя часть, тут не собранный код, давай делай грязь</span></div>
+        <div class="line"><span class="speaker stranger">Незнакомец:</span><span class="text">Ага давай олух</span></div>
+        <div class="line"><span class="speaker agni">Агнитевс:</span><span class="text">Незнакомец, ты невыносим.</span></div>
+        <div class="line"><span class="speaker stranger">Незнакомец:</span><span class="text">Специально для тебя)</span></div>
+        <div class="hint">Подсказка: рассобранный код</div>
+        <div class="code-row">
+          <input type="text" placeholder="Введи код">
+          <button>Проверить</button>
+        </div>
+        <div class="msg"></div>
+      </div>
+    </div>
+
+    <div class="final" id="final-dima">
+      <h3>Дело №2 закрыто</h3>
+      <div class="dialog">
+        <div class="line"><span class="speaker stranger">Незнакомец:</span><span class="text">Ну все за меня все.. Я все сделал!</span></div>
+        <div class="line"><span class="speaker agni">Агнитевс:</span><span class="text">ТЫ ЧТО?!</span></div>
+        <div class="line"><span class="speaker stranger">Незнакомец:</span><span class="text">Не привыкай. Я же ленивый)</span></div>
+        <div class="line"><span class="speaker agni">Агнитевс:</span><span class="text">НЕЗНАКОМЕЦ!!!!!</span></div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>Протокол «Подарок» · 5 частей · 2 дела</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
